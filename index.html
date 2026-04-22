@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Grid Layout</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial;
+}
+
+body{
+    background:#f1f1f1;
+    padding:15px;
+}
+
+/* COMMON CARD STYLE */
+.card{
+    background:#0f4c5c;
+    color:white;
+    border-radius:20px;
+    padding:30px;
+    margin-bottom:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+}
+
+.header h1{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.header p{
+    margin:10px 0;
+    font-size:18px;
+}
+
+/* SIDEBAR */
+.sidebar h2{
+    color:#4cc9f0;
+    margin-bottom:20px;
+}
+
+.sidebar p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* GRID ITEMS */
+.grid-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+}
+
+.grid-item{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.grid-item img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.grid-item h3{
+    padding:10px;
+}
+
+/* FEATURES */
+.feature{
+    background:#1e7a8a;
+    color:white;
+    border-radius:20px;
+    padding:40px;
+    text-align:center;
+    margin-bottom:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+.feature h2{
+    font-size:28px;
+}
+
+.feature p{
+    margin-top:10px;
+    font-size:18px;
+}
+
+/* FOOTER */
+.footer{
+    background:#0f4c5c;
+    color:white;
+    text-align:center;
+    padding:25px;
+    border-radius:20px;
+}
+
+/* RESPONSIVE */
+@media(min-width:768px){
+
+    .layout{
+        display:grid;
+        grid-template-columns: 250px 1fr;
+        gap:20px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<div class="card header">
+    <h1>CSS Grid Layout</h1>
+    <p>Home</p>
+    <p>About</p>
+    <p>Services</p>
+    <p>Contact</p>
+</div>
+
+<!-- MAIN LAYOUT -->
+<div class="layout">
+
+    <!-- SIDEBAR -->
+    <div class="card sidebar">
+        <h2>Sidebar</h2>
+        <p>Grid Basics</p>
+        <p>Grid Areas</p>
+        <p>Responsive Grid</p>
+        <p>Grid vs Flexbox</p>
+    </div>
+
+    <!-- GRID CONTENT -->
+    <div>
+
+        <div class="grid-container">
+
+            <div class="grid-item">
+                <img src="https://picsum.photos/400/300?1">
+                <h3>Grid Item 1</h3>
+            </div>
+
+            <div class="grid-item">
+                <img src="https://picsum.photos/400/300?2">
+                <h3>Grid Item 2</h3>
+            </div>
+
+            <div class="grid-item">
+                <img src="https://picsum.photos/400/300?3">
+                <h3>Grid Item 3</h3>
+            </div>
+
+            <div class="grid-item">
+                <img src="https://picsum.photos/400/300?4">
+                <h3>Grid Item 4</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- FEATURES -->
+<div class="feature">
+    <h2>Responsive</h2>
+    <p>Adjust to all screen sizes</p>
+</div>
+
+<div class="feature">
+    <h2>Flexible</h2>
+    <p>Easy to rearrange elements</p>
+</div>
+
+<div class="feature">
+    <h2>Powerful</h2>
+    <p>Two-Dimensional layouts</p>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>© 2026 CSS Guide Demo, All rights reserved</p>
+</div>
+
+</body>
+  </html>
